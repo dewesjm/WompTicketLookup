@@ -5,20 +5,12 @@ import { seedTicketBook } from './tickets';
 export const DEFAULT_PERSONA_ID = 'u-foreman-haddad';
 
 /**
- * Who View as offers, and each one's demo role. People are MWQ's and Deckfoot's, with the same
+ * Who View as offers, and each one's demo role: one person per role, since the app works the same
+ * for everyone in a role. The other sample people are only in the data. People are MWQ's and Deckfoot's, with the same
  * ids. Everyone may look up tickets; only the Developer may use Admin > Services.
  */
 const PERSONAS: Readonly<Record<string, Role>> = {
   'u-foreman-haddad': 'user',
-  'u-foreman-nguyen': 'user',
-  'u-foreman-brennan': 'user',
-  'u-foreman-ito': 'user',
-  'u-foreman-mendez': 'user',
-  'u-general-foreman': 'user',
-  'u-director': 'user',
-  'u-pipefitter': 'user',
-  'u-welder': 'user',
-  'u-machinist': 'user',
   'u-developer': 'developer',
 };
 

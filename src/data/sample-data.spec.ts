@@ -39,7 +39,7 @@ describe('the sample tickets', () => {
 
   it('offer View as people who are all in the sample, with one Developer', () => {
     const personas = seedPersonas();
-    expect(personas).toHaveLength(11);
+    expect(personas).toHaveLength(2);
     expect(personas.filter((p) => p.role === 'developer').map((p) => p.id)).toEqual(['u-developer']);
   });
 });

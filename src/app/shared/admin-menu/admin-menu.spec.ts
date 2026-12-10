@@ -29,7 +29,7 @@ describe('AdminMenu', () => {
   });
 
   it('is not there for someone with no admin permission', async () => {
-    const { toggle } = await open('u-welder');
+    const { toggle } = await open('u-foreman-haddad');
     expect(toggle).toBeNull();
   });
 });

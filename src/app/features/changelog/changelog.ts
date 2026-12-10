@@ -14,6 +14,13 @@ export interface ChangeLogDay {
 
 export const CHANGE_LOG: readonly ChangeLogDay[] = [
   {
+    date: '2026-12-10',
+    changed: [
+      'Sample people match the other Forge apps: Rita Haddad is now Casey Brooks, Avery Brooks is now Marcus Flynn, Casey Park is now Morgan Hale, Ivy Chen is now Ivy Sato, and Morgan Lee is now Drew Sandoval.',
+      'View as lists just Casey Brooks and the Developer, since the app works the same for everyone else.',
+    ],
+  },
+  {
     date: '2026-11-24',
     added: [
       'Womp Ticket Lookup: enter a confirmation number to see its ticket and every charge to it.',

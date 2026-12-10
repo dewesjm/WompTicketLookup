@@ -14,6 +14,6 @@ describe('App', () => {
 
     expect(header.querySelector('a[href="/"]')?.textContent).toContain('Womp Ticket Lookup');
     expect(header.textContent).toContain('Quick Links');
-    expect(header.querySelector('wt-avatar-menu button')?.textContent?.trim()).toBe('RH');
+    expect(header.querySelector('wt-avatar-menu button')?.textContent?.trim()).toBe('CB');
   });
 });

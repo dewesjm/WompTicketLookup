@@ -21,8 +21,8 @@
     {
       "id": "u-foreman-haddad",
       "employeeNumber": "E01207",
-      "firstName": "Rita",
-      "lastName": "Haddad",
+      "firstName": "Casey",
+      "lastName": "Brooks",
       "title": "Pipe Foreman",
       "costCenter": "41560"
     },
@@ -85,8 +85,8 @@
     {
       "id": "u-welder-3",
       "employeeNumber": "E21688",
-      "firstName": "Avery",
-      "lastName": "Brooks",
+      "firstName": "Marcus",
+      "lastName": "Flynn",
       "title": "Welder",
       "costCenter": "41570"
     },
@@ -101,16 +101,16 @@
     {
       "id": "u-shop-welder",
       "employeeNumber": "E52274",
-      "firstName": "Morgan",
-      "lastName": "Lee",
+      "firstName": "Drew",
+      "lastName": "Sandoval",
       "title": "Shop Welder",
       "costCenter": "41570"
     },
     {
       "id": "u-admin",
       "employeeNumber": "E00977",
-      "firstName": "Casey",
-      "lastName": "Park",
+      "firstName": "Morgan",
+      "lastName": "Hale",
       "title": "Planning Admin",
       "costCenter": "40100"
     },
@@ -206,7 +206,7 @@
       "id": "u-ivy-chen",
       "employeeNumber": "E61096",
       "firstName": "Ivy",
-      "lastName": "Chen",
+      "lastName": "Sato",
       "title": "Electrician",
       "costCenter": "41580"
     },

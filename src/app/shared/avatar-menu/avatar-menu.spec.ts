@@ -18,7 +18,7 @@ describe('AvatarMenu', () => {
 
   it('shows initials and opens to the viewer and the theme list', async () => {
     const { fixture, page, toggle } = await setup();
-    expect(toggle.textContent?.trim()).toBe('RH');
+    expect(toggle.textContent?.trim()).toBe('CB');
     expect(page.querySelector('[role="radiogroup"]')).toBeNull();
 
     toggle.click();
@@ -26,7 +26,7 @@ describe('AvatarMenu', () => {
     expect(toggle.getAttribute('aria-expanded')).toBe('true');
     expect(page.querySelectorAll('[role="radio"]').length).toBe(ALL_THEMES.length + 1);
     expect(page.querySelector('app-shared-theme-picker')).toBeNull();
-    expect(page.querySelector('#avatar-menu-panel')?.textContent).toContain('Rita Haddad');
+    expect(page.querySelector('#avatar-menu-panel')?.textContent).toContain('Casey Brooks');
   });
 
   it('picks a theme and marks it checked', async () => {
@@ -70,7 +70,7 @@ describe('AvatarMenu', () => {
     toggle.click();
     await fixture.whenStable();
     const select = page.querySelector<HTMLSelectElement>('[data-testid="persona"]')!;
-    expect(select.options.length).toBe(11);
+    expect(select.options.length).toBe(2);
     expect(select.value).toBe('u-foreman-haddad');
 
     select.value = 'u-developer';

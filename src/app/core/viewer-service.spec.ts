@@ -14,7 +14,7 @@ describe('ViewerService', () => {
   it('starts on the default persona, the shop machinist, with no admin permissions', async () => {
     const viewer = await setup();
     expect(viewer.viewer().id).toBe('u-foreman-haddad');
-    expect(viewer.initials()).toBe('RH');
+    expect(viewer.initials()).toBe('CB');
     expect(viewer.permissions()).toEqual([]);
   });
 
@@ -26,10 +26,10 @@ describe('ViewerService', () => {
 
   it('switches persona and saves the choice', async () => {
     const viewer = await setup();
-    viewer.setPersona('u-welder');
-    expect(viewer.viewer().name).toBe('Sam Kowalski');
-    expect(viewer.initials()).toBe('SK');
-    expect(TestBed.inject(PreferencesService).preferences().personaId).toBe('u-welder');
+    viewer.setPersona('u-developer');
+    expect(viewer.viewer().name).toBe('Cameron Ellis');
+    expect(viewer.initials()).toBe('CE');
+    expect(TestBed.inject(PreferencesService).preferences().personaId).toBe('u-developer');
   });
 
   it('ignores a persona that does not exist, and falls back to the default for a stale saved one', async () => {
